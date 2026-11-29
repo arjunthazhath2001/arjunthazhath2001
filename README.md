@@ -2,7 +2,7 @@
 Pretty much any skill can be learnt and mastered - Sales, Coding, Entrepreneurship, even Rocketry!!!
 
 Link to my certifications:
-AWS DevOps Professional - https://www.credly.com/badges/c673e204-62cd-4535-bbea-061933c917cf/linked_in_profile
+AWS DevOps Professional - https://www.credly.com/badges/c673e204-62cd-4535-bbea-061933c917cf/linked_in_profile <br>
 AWS Developer Associate - https://www.credly.com/badges/98759eb2-3223-42c4-b34c-9123f54b97e0/linked_in_profile
 
 # 💻 Tech Stack:
