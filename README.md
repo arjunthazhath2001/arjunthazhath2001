@@ -1,4 +1,4 @@
-#FYI - Crucial repos are private and not public. Can only be disclosed in meetings
+# FYI - Crucial repos are private and not public. Can only be disclosed in meetings
 
 # 💫 About Me:
 Pretty much any skill can be learnt and mastered - Sales, Coding, Entrepreneurship, even Rocketry!!!
